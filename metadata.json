@@ -1,0 +1,6 @@
+{
+  "name": "ScrollSmart — AI Reel Recommendation Agent",
+  "description": "AI-powered agent tracking latent interest via Bayesian posteriors and MMR retrieval with adversarial hype filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
